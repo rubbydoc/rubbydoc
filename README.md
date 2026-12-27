@@ -48,11 +48,21 @@ My goal is to build reliable automated tests and continue growing as a QA Automa
 
 ## 💻 Featured Projects
 
-### 1. TBA
+### 1. [NovaShop – E-commerce Test Automation](https://github.com/rubbydoc/ecommerce-playwright-automation)
+
+End-to-end UI test automation using Playwright and TypeScript.
+
+- Built a test automation framework using the Page Object Model (POM).
+- Created reusable fixtures and managed test data using JSON files.
+- Automated login, product search, sorting, cart, coupon, and checkout scenarios.
+- Configured tests for Chromium, Firefox, and WebKit.
+- Set up GitHub Actions to run automated tests and upload HTML reports.
+
+**Tech Stack:** Playwright | TypeScript | GitHub Actions | JSON
 
 ---
 
-## 📚 Currently Learning
+## 🚀 Technical Skills & Focus Areas
 
 - Playwright with JavaScript and TypeScript
 - Advanced UI Automation
