@@ -62,7 +62,7 @@ End-to-end UI test automation using Playwright and TypeScript.
 
 ---
 
-## 🚀 Technical Skills & Focus Areas
+## 🚀 Focus Areas
 
 - Playwright with JavaScript and TypeScript
 - Advanced UI Automation
